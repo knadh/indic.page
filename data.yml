@@ -1,4 +1,11 @@
 ---
+- name: HindiFontGen Shree Lipi Converter
+  description: Converts Hindi and Marathi text between Unicode and Shree-Dev-0708 codes in the browser and checks for conversion differences.
+  url: "https://hindifontgen.in/unicode-to-shree-lipi-converter.html"
+  languages: [Hindi, Marathi]
+  categories: [Tools]
+  tags: [Proprietary]
+  
 - name: Swathanthra Malayalam Computing (SMC)
   description: A non-profit free software collective engaged in development, localization, standardization and popularization of various FOSS in Malayalam.
   url: "https://smc.org.in"
